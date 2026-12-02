@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+
+## [v102] - 2026-12-02
+
 * Stop exporting the `JAVA_TOOL_OPTIONS` config var to the build. Use `:jvm-opts` in `project.clj` or a `bin/build` script for JVM options that the build needs. ([#262](https://github.com/heroku/heroku-buildpack-clojure/pull/262))
 
 ## [v101] - 2026-11-16
@@ -183,7 +186,8 @@
 * Initial release.
 * Use Leiningen `1.5.2`.
 
-[unreleased]: https://github.com/heroku/heroku-buildpack-clojure/compare/v101...main
+[unreleased]: https://github.com/heroku/heroku-buildpack-clojure/compare/v102...main
+[v102]: https://github.com/heroku/heroku-buildpack-clojure/compare/v101...v102
 [v101]: https://github.com/heroku/heroku-buildpack-clojure/compare/v100...v101
 [v100]: https://github.com/heroku/heroku-buildpack-clojure/compare/v99...v100
 [v99]: https://github.com/heroku/heroku-buildpack-clojure/compare/v98...v99
