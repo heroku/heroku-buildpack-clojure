@@ -76,4 +76,17 @@ RSpec.describe 'Clojure buildpack configuration' do
       end
     end
   end
+
+  it 'does not pass JAVA_TOOL_OPTIONS to the build' do
+    new_default_hatchet_runner('lein-2.x-with-uberjar').tap do |app|
+      app.before_deploy do
+        app.set_config('JAVA_TOOL_OPTIONS' => '-Dheroku.test.marker=true')
+      end
+
+      app.deploy do
+        expect(app).to be_deployed
+        expect(clean_output(app.output)).not_to include('heroku.test.marker')
+      end
+    end
+  end
 end

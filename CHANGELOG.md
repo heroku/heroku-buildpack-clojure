@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+* Stop exporting the `JAVA_TOOL_OPTIONS` config var to the build. Use `:jvm-opts` in `project.clj` or a `bin/build` script for JVM options that the build needs. ([#262](https://github.com/heroku/heroku-buildpack-clojure/pull/262))
 
 ## [v101] - 2026-11-16
 
