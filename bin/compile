@@ -19,7 +19,7 @@ source "${BUILDPACK_DIR}/lib/openjdk.sh"
 # shellcheck source=lib/lein.sh
 source "${BUILDPACK_DIR}/lib/lein.sh"
 
-util::export_env_dir "${ENV_DIR}" "." "JAVA_OPTS"
+util::export_env_dir "${ENV_DIR}" "." "JAVA_OPTS|JAVA_TOOL_OPTIONS"
 
 # Temporary workaround for rate limiting by Maven Central.
 MAVEN_CENTRAL_MIRROR_URL="https://maven-central.storage-download.googleapis.com/maven2/"
