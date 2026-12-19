@@ -1,7 +1,7 @@
 # These targets are not files
 .PHONY: lint lint-scripts lint-ruby check-format format run publish
 
-STACK ?= heroku-24
+STACK ?= heroku-26
 FIXTURE ?= test/spec/fixtures/repos/lein-2.x-with-uberjar
 
 # Converts a stack name of `heroku-NN` to its build Docker image tag of `heroku/heroku:NN-build`.
